@@ -1,0 +1,15 @@
+COMO GERAR O APK DO TRIBOCONTATO HIPOIDE
+
+O repositório já traz tudo: o app está na pasta android e o compilador está em .github/workflows/apk.yml.
+
+1. No navegador, abra o repositório no GitHub.
+
+2. Abra a aba "Actions", toque em "APK" e em "Run workflow".
+
+3. A compilação leva em torno de 20 a 40 minutos na primeira vez.
+
+4. Quando o círculo ficar verde, toque no trabalho concluído e, em "Artifacts", toque no arquivo do APK. Baixa um zip com o APK. Extraia e instale no celular.
+
+Se a aba "Actions" pedir para habilitar os workflows, toque em habilitar.
+
+O arquivo android/tribo_android.py é gerado a partir de TRIBOCONTATO_HIPOIDE.py pelo gerar_tribo_android.py. Depois de mudar o programa principal, rode o gerador e envie o tribo_android.py novo.
